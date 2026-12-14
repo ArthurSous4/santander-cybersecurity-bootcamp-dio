@@ -25,7 +25,7 @@ Cada projeto segue uma abordagem completa (**Red Team + Blue Team**):
 | # | Projeto | Ferramentas & Conceitos | Status | Link |
 |---|---------|-------------------------|--------|------|
 | **01** | **Simulação de Ataques de Força Bruta & Password Spraying** | Kali Linux, Metasploitable 2, Nmap, Medusa, Hydra, `enum4linux`, `smbclient`, Hardening (FTP, Web/DVWA, SMB) | ✅ Concluído | [Acessar Write-up](./01-brute-force-medusa/README.md) |
-| **02** | **Automação de Segurança com Python** | Python, análise defensiva e contramedidas | 🚧 Em progresso | — |
+| **02** | **Estudo Conceitual e Defesa contra Ameaças (Python)** | Python, `cryptography` (Fernet), `pynput`, IoCs e Defesa (*Blue Team*) | ✅ Concluído | [Acessar Documentação](./02-estudo-defensivo-malwares-python/README.md) |
 | **03** | **GuardAI — Projeto Final** | IA aplicada à Cibersegurança | ⏳ Planejado | — |
 
 ---
